@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nsp-media-check"
+version = "1.0.0"
+description = "Free offline EBU R128 broadcast loudness, A/V sync, stream integrity, 5-keyframe contact sheet, and WCAG/BBC caption-accessibility auditor (MIT, stdlib + FFmpeg)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Andrew White Jr. / NorthStar Prime" }]
+keywords = ["ffmpeg", "ebu-r128", "lufs", "accessibility", "captions", "srt", "vtt", "qc", "media", "podcast"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.urls]
+Homepage = "https://github.com/andrewwhitecog-tech/nsp-media-check"
+Repository = "https://github.com/andrewwhitecog-tech/nsp-media-check"
+Issues = "https://github.com/andrewwhitecog-tech/nsp-media-check/issues"
+
+[project.scripts]
+media-check = "nsp_media_check.cli:main"
+nsp-media-check = "nsp_media_check.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nsp_media_check*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
